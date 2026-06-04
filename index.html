@@ -1,0 +1,162 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>栖味餐厅 | 城市里的当代中餐</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header" data-header>
+      <a class="brand" href="#top" aria-label="栖味餐厅首页">
+        <span class="brand-mark">栖</span>
+        <span>栖味餐厅</span>
+      </a>
+
+      <button class="nav-toggle" type="button" aria-label="打开导航" aria-expanded="false" data-nav-toggle>
+        <span></span>
+        <span></span>
+      </button>
+
+      <nav class="site-nav" data-nav>
+        <a href="#menu">菜单</a>
+        <a href="#space">空间</a>
+        <a href="#booking">预订</a>
+        <a href="#contact">位置</a>
+      </nav>
+    </header>
+
+    <main id="top">
+      <section class="hero" aria-label="栖味餐厅首页主视觉">
+        <img class="hero-image" src="assets/restaurant-hero.png" alt="温暖灯光下的当代中餐厅空间与餐桌" />
+        <div class="hero-shade"></div>
+        <div class="hero-content">
+          <p class="eyebrow">Modern Chinese Dining</p>
+          <h1>把一顿晚餐，做成城市里的短暂停留。</h1>
+          <p class="hero-copy">
+            栖味把时令食材、暖黄灯光和厨房里的烟火气，慢慢端到你面前。
+          </p>
+          <div class="hero-actions">
+            <a class="button primary" href="#booking">预订餐位</a>
+            <a class="button ghost" href="#menu">查看招牌</a>
+          </div>
+        </div>
+      </section>
+
+      <section class="intro" aria-label="餐厅亮点">
+        <div class="intro-copy">
+          <p class="eyebrow">Tonight at Qiwei</p>
+          <h2>熟悉的风味，以更轻盈的方式上桌。</h2>
+        </div>
+        <div class="intro-grid">
+          <article>
+            <span>01</span>
+            <h3>时令菜单</h3>
+            <p>每月更新主厨菜单，让江南河鲜、山野菌菇和本地蔬果保持新鲜表达。</p>
+          </article>
+          <article>
+            <span>02</span>
+            <h3>开放厨房</h3>
+            <p>从火候到摆盘都可被看见，晚餐节奏自然、安静、有一点仪式感。</p>
+          </article>
+          <article>
+            <span>03</span>
+            <h3>小型聚会</h3>
+            <p>适合双人约会、朋友晚餐和 8 到 12 人私享包间。</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="menu-band" id="menu" aria-label="招牌菜单">
+        <div class="section-heading">
+          <p class="eyebrow">Signature Plates</p>
+          <h2>本季招牌</h2>
+        </div>
+        <div class="menu-list">
+          <article class="dish-card">
+            <div>
+              <h3>桂花烟熏乳鸽</h3>
+              <p>低温熟成，桂花木轻烟，外皮微脆。</p>
+            </div>
+            <strong>¥168</strong>
+          </article>
+          <article class="dish-card">
+            <div>
+              <h3>松露菌菇豆腐</h3>
+              <p>手工豆腐、山野菌菇、白松露油。</p>
+            </div>
+            <strong>¥98</strong>
+          </article>
+          <article class="dish-card">
+            <div>
+              <h3>陈皮黑豚叉烧</h3>
+              <p>慢烤黑豚肉，陈皮蜜汁收尾。</p>
+            </div>
+            <strong>¥138</strong>
+          </article>
+          <article class="dish-card">
+            <div>
+              <h3>龙井青柠冷泡</h3>
+              <p>龙井茶香与青柠酸度，适合餐前。</p>
+            </div>
+            <strong>¥46</strong>
+          </article>
+        </div>
+      </section>
+
+      <section class="space" id="space" aria-label="餐厅空间">
+        <div class="space-panel">
+          <p class="eyebrow">Private & Casual</p>
+          <h2>从吧台到包间，晚餐可以按你的节奏展开。</h2>
+          <p>
+            主厅保留舒适距离，吧台适合临时小酌，包间配独立服务动线。晚间灯光会逐步调暗，让谈话自然成为餐桌的中心。
+          </p>
+        </div>
+        <div class="hours" id="contact">
+          <h3>营业时间</h3>
+          <p><span>周一至周五</span><strong>17:30 - 22:30</strong></p>
+          <p><span>周末及节假日</span><strong>11:30 - 14:00 / 17:00 - 23:00</strong></p>
+          <p><span>地址</span><strong>上海市静安区青梧路 88 号 2 层</strong></p>
+        </div>
+      </section>
+
+      <section class="booking" id="booking" aria-label="预订餐位">
+        <div class="section-heading">
+          <p class="eyebrow">Reserve</p>
+          <h2>预订餐位</h2>
+        </div>
+        <form class="booking-form">
+          <label>
+            姓名
+            <input type="text" name="name" placeholder="你的姓名" autocomplete="name" />
+          </label>
+          <label>
+            日期
+            <input type="date" name="date" />
+          </label>
+          <label>
+            人数
+            <select name="guests">
+              <option>2 位</option>
+              <option>4 位</option>
+              <option>6 位</option>
+              <option>8 位以上</option>
+            </select>
+          </label>
+          <label>
+            电话
+            <input type="tel" name="phone" placeholder="用于确认预订" autocomplete="tel" />
+          </label>
+          <button class="button primary" type="submit">提交预订</button>
+        </form>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <span>栖味餐厅</span>
+      <span>城市当代中餐 · 上海静安</span>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
